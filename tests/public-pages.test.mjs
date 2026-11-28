@@ -207,7 +207,9 @@ test('serves the privacy, support and delete-account pages with the site header,
   const [privacy, support, deletion] = publicPages.map(([, html]) => html);
   assert.match(privacy, /<h1 id="page-title">Privacy Policy<\/h1>/);
   assert.match(privacy, /Last updated: \d{1,2} [A-Z][a-z]+ \d{4}/);
-  assert.match(pageText(privacy), /run by aleapproved in the United Kingdom/);
+  assert.match(pageText(privacy), /run by Alessandro Gillies \(trading as aleapproved\) in the United Kingdom/);
+  assert.doesNotMatch(pageText(privacy), /Before Eye O Ewe can sell Pro|backed up every day/);
+  assert.doesNotMatch(pageText(deletion), /daily backups/);
   assert.match(privacy, /href="mailto:privacy@eyeoewe\.app"/);
   assert.match(pageText(privacy), /for people aged 18 and over/);
   assert.match(privacy, /href="\/delete-account\/"/);
