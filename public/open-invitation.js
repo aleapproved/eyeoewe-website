@@ -12,7 +12,7 @@
 (() => {
   // Where to install the app, per platform. Give iPhones their store link here when the app is there.
   const stores = {
-    android: 'https://play.google.com/apps/internaltest/4701549140080017667',
+    android: 'https://play.google.com/apps/testing/app.eyeoewe',
     ios: null,
   };
 
