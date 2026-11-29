@@ -10,7 +10,7 @@ screens, centred, in this order:
 - `Free to start. Ad-free forever.`, with
   `Unlimited expenses in one group. Go Pro for more.`
 - Google's official `Get it on Google Play` badge, used as Google's badge
-  guidelines require, linking to the Google Play internal testing opt-in so
+  guidelines require, linking to the Google Play closed testing opt-in so
   invited testers can install the app.
 - Two screens of the real app side by side, with no captions and made-up
   names and amounts: a group's main page, with its balance and recent expenses,

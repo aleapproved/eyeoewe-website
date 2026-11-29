@@ -5,7 +5,7 @@ import { test } from 'node:test';
 import vm from 'node:vm';
 
 const script = readFileSync(resolve(process.cwd(), 'public/open-invitation.js'), 'utf8');
-const installUrl = 'https://play.google.com/apps/internaltest/4701549140080017667';
+const installUrl = 'https://play.google.com/apps/testing/app.eyeoewe';
 const inviteId = '0123456789abcdef0123456789abcdef';
 const secret = '0123456789abcdef'.repeat(4);
 const androidChrome =

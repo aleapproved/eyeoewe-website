@@ -13,7 +13,7 @@ const bodyText = body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const styles = read('public/styles.css');
 const home = read('public/home.css');
 const theme = read('public/theme.js');
-const installUrl = 'https://play.google.com/apps/internaltest/4701549140080017667';
+const installUrl = 'https://play.google.com/apps/testing/app.eyeoewe';
 const redirects = read('public/_redirects');
 const headers = read('public/_headers');
 const assetLinksText = read('public/.well-known/assetlinks.json');
@@ -276,7 +276,7 @@ test('says what to do on every platform, and shows the Join button only when the
   assert.ok(exists('public/open-invitation.js'));
 });
 
-test('links the homepage and the join page only to the Play internal testing opt-in', () => {
+test('links the homepage and the join page only to the Play closed testing opt-in', () => {
   const external = (page) => (page.match(/href="https?:[^"]*"/g) ?? []).filter((link) => !link.includes('eyeoewe.app'));
   assert.deepEqual(external(root), [`href="${installUrl}"`]);
   assert.deepEqual(external(join), [installUrl, installUrl, installUrl].map((url) => `href="${url}"`));
